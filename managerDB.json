@@ -1,0 +1,22 @@
+[
+    {
+        "name": "david adabesi",
+        "username": "david0135-m",
+        "password": "dav012"
+    },
+    {
+        "name": "manager test",
+        "username": "test-m",
+        "password": "test"
+    },
+    {
+        "name": "admin1",
+        "username": "admin001-m",
+        "password": "0001"
+    },
+    {
+        "name": "admin2",
+        "username": "admin002-m",
+        "password": "0002"
+    }
+]

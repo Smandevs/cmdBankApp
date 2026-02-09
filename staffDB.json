@@ -1,0 +1,32 @@
+[
+    {
+        "name": "sharon smith",
+        "username": "admin01-s",
+        "password": "000111"
+    },
+    {
+        "name": "dominic adolf",
+        "username": "admin02-s",
+        "password": "staff2"
+    },
+    {
+        "name": "david beckham",
+        "username": "admin03-s",
+        "password": "111000"
+    },
+    {
+        "name": "chisom johnson",
+        "username": "chisom-s",
+        "password": "staff@123"
+    },
+    {
+        "name": "abcd",
+        "username": "abcd-s",
+        "password": "abcd"
+    },
+        {
+        "name": "staff test",
+        "username": "test-s",
+        "password": "test"
+    }
+]

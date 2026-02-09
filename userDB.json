@@ -1,0 +1,65 @@
+[
+    {
+        "name": "john snow",
+        "username": "jonny",
+        "password": "0101j",
+        "pin": "1111",
+        "balance": 4000,
+        "status": "deactivated",
+        "accountNumber": 2227384576
+    },
+    {
+        "name": "luke cage",
+        "username": "lu-g",
+        "password": "test",
+        "pin": "1110",
+        "balance": 4930,
+        "status": "deactivated",
+        "accountNumber": 2224676361
+    },
+    {
+        "name": "andrew tate",
+        "username": "andrew",
+        "password": "andy01",
+        "pin": "0303",
+        "balance": 2320,
+        "status": "active",
+        "accountNumber": 2225593320
+    },
+    {
+        "name": "lumen",
+        "username": "lumen7365",
+        "password": "100110",
+        "pin": "9010",
+        "balance": 57000,
+        "status": "active",
+        "accountNumber": 2226106425
+    },
+    {
+        "name": "customer test",
+        "username": "test",
+        "password": "test",
+        "pin": "2001",
+        "balance": 100000,
+        "status": "active",
+        "accountNumber": 2220000425
+    },
+    {
+        "name": "",
+        "username": "",
+        "password": "",
+        "pin": "",
+        "balance": 1000,
+        "status": "active",
+        "accountNumber": 2225387051
+    },
+    {
+        "name": "AAA",
+        "username": "AAA",
+        "password": "AAAA",
+        "pin": "1010",
+        "balance": 20,
+        "status": "active",
+        "accountNumber": 2223976680
+    }
+]
